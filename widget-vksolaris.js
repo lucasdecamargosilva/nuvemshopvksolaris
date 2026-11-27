@@ -174,7 +174,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
         .q-btn-trigger-ia {
             position: absolute; top: 140px; right: 14px; z-index: 100;
             background: none; border: none; padding: 0; cursor: pointer;
-            width: 75px; height: 75px;
+            width: 65px; height: 65px; /* 27/11 (Lucas): selo um pouco menor (era 75) */
             display: flex; align-items: center; justify-content: center;
             filter: drop-shadow(0 3px 10px rgba(0,0,0,0.22));
             animation: q-shake 3s infinite;
@@ -182,7 +182,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
         }
         .q-btn-trigger-ia:hover { filter: drop-shadow(0 6px 18px rgba(0,0,0,0.32)); }
         .q-btn-trigger-ia img { width: 100%; height: 100%; object-fit: contain; }
-        @media (min-width: 768px) { .q-btn-trigger-ia { width: 90px; height: 90px; top: 180px; right: 18px; } }
+        @media (min-width: 768px) { .q-btn-trigger-ia { width: 78px; height: 78px; top: 180px; right: 18px; } }
 
         /* ── Inline button ── */
         .q-btn-inline-provador {
